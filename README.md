@@ -1,5 +1,5 @@
-# AI263 — mappe e schemi animati
+# AI263 — mappa e schemi animati
 
-Repository per le mappe interattive e gli schemi animati (HTML) del corso **AI263**.
+Corso **AI263** (Red Hat OpenShift AI Administration): una mappa interattiva (3 capitoli, 5 scene) e 5 schemi animati, solo HTML.
 
-Al momento vuota: il materiale verrà aggiunto qui. Solo file HTML, nessun manuale o materiale ufficiale Red Hat.
+Pubblicati su GitHub Pages: https://federicovolpe.github.io/ai263-slide/
